@@ -1,0 +1,53 @@
+/* ===== GLOBAL ===== */
+* { box-sizing: border-box; }
+body { background-color: #f0f2f5; font-family: 'Segoe UI', sans-serif; }
+
+/* ===== AUTH PAGES ===== */
+.auth-body { background: linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%); }
+.auth-card {
+  width: 100%;
+  max-width: 460px;
+  border: none;
+  border-radius: 16px;
+}
+
+/* ===== NAVBAR ===== */
+.navbar { padding: 0.75rem 1.5rem; box-shadow: 0 2px 8px rgba(0,0,0,0.15); }
+
+/* ===== CARDS ===== */
+.card { border: none; border-radius: 12px; }
+.card-header { 
+  padding: 1rem 1.25rem; 
+  border-radius: 12px 12px 0 0 !important; 
+  border-bottom: 1px solid rgba(0,0,0,0.08);
+}
+
+/* ===== BADGES / PILLS ===== */
+.badge-priority-low    { background: #d4edda; color: #155724; }
+.badge-priority-medium { background: #fff3cd; color: #856404; }
+.badge-priority-high   { background: #ffe5d0; color: #7b2d00; }
+.badge-priority-critical { background: #f8d7da; color: #721c24; }
+
+.badge-status-pending    { background: #fff3cd; color: #856404; }
+.badge-status-inprogress { background: #cff4fc; color: #055160; }
+.badge-status-resolved   { background: #d1e7dd; color: #0a3622; }
+
+/* ===== TABLE ===== */
+.table th { font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.04em; }
+.table td { vertical-align: middle; font-size: 0.9rem; }
+
+/* ===== FORMS ===== */
+.form-control:focus, .form-select:focus {
+  border-color: #1a73e8;
+  box-shadow: 0 0 0 0.2rem rgba(26, 115, 232, 0.15);
+}
+
+/* ===== BUTTONS ===== */
+.btn { border-radius: 8px; }
+.btn-primary { background: #1a73e8; border-color: #1a73e8; }
+.btn-primary:hover { background: #1558b0; border-color: #1558b0; }
+
+/* ===== ANIMATIONS ===== */
+.card { transition: transform 0.15s ease; }
+.card:hover { transform: translateY(-1px); }
+.table-hover tbody tr:hover { background: rgba(26, 115, 232, 0.04); }
